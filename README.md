@@ -39,7 +39,7 @@
 ![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-3D4F5F?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET Android](https://img.shields.io/badge/.NET_Android-3D4F5F?style=flat-square&logo=android&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-3D4F5F?style=flat-square&logo=dotnet&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-3D4F5F?style=flat-square&logo=blazor&logoColor=white)<br>
+![Blazor](https://img.shields.io/badge/Blazor-3D4F5F?style=flat-square&logo=blazor&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-3D4F5F?style=flat-square)
 ![Azure](https://img.shields.io/badge/Azure-3D4F5F?style=flat-square)
 ![Unity](https://img.shields.io/badge/Unity-3D4F5F?style=flat-square&logo=unity&logoColor=white)
